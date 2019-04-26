@@ -7,6 +7,7 @@ This page has been updated on April 26, 2019.
 # List of Original Maps
 # Valve Maps
 ## Arena
+Temporarily removed until TF2 Bot Overhaul supports Arena Mode.
 ```
 arena_badlands
 arena_byre
@@ -82,6 +83,7 @@ koth_suijin
 ```
 
 ## Mannpower
+Temporarily removed until TF2 Bot Overhaul supports Mannpower Mode.
 ```
 ctf_foundry
 ctf_gorge
@@ -90,6 +92,7 @@ ctf_thundermountain
 ```
 
 ## PASS Time
+Temporarily removed until TF2 Bot Overhaul supports PASS Time Mode.
 ```
 pass_brickyard
 pass_district
@@ -140,6 +143,7 @@ sd_doomsday
 # List of Custom Maps
 WARNING: On Custom Maps, Bots feature is unstable and may encounter bugs/issues.
 ## Arena
+Temporarily removed until TF2 Bot Overhaul supports Arena Mode.
 ```
 arena_backlot_rc2
 arena_generator_final
@@ -262,7 +266,7 @@ pl_volcanic_a26
 pl_waste_v2
 ```
 
-## Animus
+## Payload Race
 ```
 plr_animus_a8
 plr_cornfield_c1
@@ -285,6 +289,7 @@ tc_strata_b1c
 ```
 
 ## PASS Time
+Temporarily removed until TF2 Bot Overhaul supports PASS Time Mode.
 ```
 pass_degrootkeep
 ```
