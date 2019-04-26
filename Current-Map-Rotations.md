@@ -7,6 +7,7 @@ This page has been updated on April 26, 2019.
 # List of Original Maps
 # Valve Maps
 ## Arena
+```
 arena_badlands
 arena_byre
 arena_granary
@@ -17,8 +18,10 @@ arena_ravine
 arena_sawmill
 arena_watchtower
 arena_well
+```
 
 ## Attack & Defend
+```
 cp_dustbowl
 cp_egypt_final
 cp_gorge
@@ -29,8 +32,10 @@ cp_mossrock
 cp_mountainlab
 cp_steel
 cp_degrootkeep
+```
 
 ## Capture the Flag
+```
 ctf_2fort
 ctf_2fort_invasion
 ctf_doublecross
@@ -38,8 +43,10 @@ ctf_landfall
 ctf_sawmill
 ctf_turbine
 ctf_well
+```
 
 ## Control Points
+```
 cp_5gorge
 cp_badlands
 cp_fastlane
@@ -56,8 +63,10 @@ cp_vanguard
 cp_well
 cp_yukon_final
 cp_standin_final
+```
 
 ## King of the Hill
+```
 koth_badlands
 koth_brazil
 koth_bagel_event
@@ -70,19 +79,25 @@ koth_nucleus
 koth_probed
 koth_sawmill
 koth_suijin
+```
 
 ## Mannpower
+```
 ctf_foundry
 ctf_gorge
 ctf_hellfire
 ctf_thundermountain
+```
 
 ## PASS Time
+```
 pass_brickyard
 pass_district
 pass_timbertown
+```
 
 ## Payload
+```
 pl_badwater
 pl_barnblitz
 pl_borneo
@@ -94,31 +109,45 @@ pl_hoodoo_final
 pl_swiftwater_final1
 pl_thundermountain
 pl_upward
+```
 
 ## Payload Race
+```
 plr_hightower
 plr_nightfall_final
+```
 
 ## Player Destruction
+```
 pd_watergate
+```
 
 ## Robot Destruction
+```
 rd_asteroid
+```
 
 ## Territorial Control
+```
 tc_hydro
+```
 
 ## Special Delivery
+```
 sd_doomsday
+```
 
 # List of Custom Maps
 WARNING: On Custom Maps, Bots feature is unstable and may encounter bugs/issues.
 ## Arena
+```
 arena_backlot_rc2
 arena_generator_final
 arena_hardhat_b2a
+```
 
 ## Capture the Flag
+```
 ctf_2fort_revamp_b3
 ctf_2villa_a11
 ctf_aerospace_b4
@@ -137,14 +166,19 @@ ctf_shuangcheng
 ctf_stockpile_b2
 ctf_wildfire_rc
 ctf_wiretap_b1
+```
+
 ## Attack & Defend CTF
+```
 ctf_bayou_c
 ctf_haarp
 ctf_premuda_b1b
 ctf_slate_b2
 ctf_vector_v1
+```
 
 ## Control Points
+```
 cp_antiquity_b18
 cp_burghausen_rc1
 cp_croissant_final
@@ -156,9 +190,14 @@ cp_rooftop_b6
 cp_tidal_v4
 cp_tidewater_72a
 cp_warmfront
+```
+## Control Points + King of the Hill
+```
 cp_sulfur_rc2
+```
 
 ## Attack & Defend
+```
 cp_alloy_rc3
 cp_hadal_b13a
 cp_helmsdeep_v2
@@ -169,8 +208,10 @@ cp_rumble_rc5
 cp_treehouse_b4
 cp_upland_rc4
 cp_hybrid_v2
+```
 
-## Bagel
+## King of the Hill
+```
 koth_bagel_rc2a
 koth_basalt_rc2
 koth_chasm_b1
@@ -193,8 +234,10 @@ koth_traingrid_b2
 koth_trainsawlaser_rc2
 koth_trenchfoot_b1a
 koth_watermill_final
+```
 
 ## Payload
+```
 pl_alpen_rc1
 pl_angkor_rc2
 pl_cactuscanyon_rev07a
@@ -217,27 +260,38 @@ pl_rumble_rc1
 pl_shoreleave_rc1
 pl_volcanic_a26
 pl_waste_v2
+```
 
 ## Animus
+```
 plr_animus_a8
 plr_cornfield_c1
 plr_highwind_a4
 plr_panic_b2
 plr_rollout_a3
+```
 
 ## Special Delivery
+```
 sd_congo_a4
 sd_hunted
+```
 
 ## Territorial Control
+```
 tc_meridian_rc3
 tc_spectre_b5
 tc_strata_b1c
+```
 
 ## PASS Time
+```
 pass_degrootkeep
+```
 
 ## Player Destruction
+```
 pd_degroot
 pd_elvvis2
 pd_tribute_b3
+```
