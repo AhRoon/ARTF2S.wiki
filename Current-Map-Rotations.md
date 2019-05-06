@@ -2,7 +2,7 @@
 This page contains current map rotation we are running now.
 
 # Update History
-This page has been updated on April 26, 2019.
+This page has been updated on May 6th, 2019.
 
 # List of Original Maps
 # Valve Maps
