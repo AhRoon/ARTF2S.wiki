@@ -142,6 +142,8 @@ sd_doomsday
 
 # List of Custom Maps
 WARNING: On Custom Maps, Bots feature is unstable and may encounter bugs/issues.
+IF you found any bot related bugs/issues, type /rtv in chat to request a map change vote.
+
 ## Arena
 Temporarily removed until TF2 Bot Overhaul supports Arena Mode.
 ```
