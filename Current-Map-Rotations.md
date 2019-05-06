@@ -170,6 +170,9 @@ ctf_shuangcheng
 ctf_stockpile_b2
 ctf_wildfire_rc
 ctf_wiretap_b1
+ctf_chaos
+ctf_impact2
+ctf_vitalism_b2
 ```
 
 ## Attack & Defend CTF
@@ -190,11 +193,32 @@ cp_drudgery_b2
 cp_generator_final
 cp_glassworks_rc6a
 cp_priderock_b2
-cp_rooftop_b6
 cp_tidal_v4
 cp_tidewater_72a
-cp_warmfront
+cp_alamo
+cp_whitefrost_b3
+cp_ashville_b6
+cp_bazillion_rc2
+cp_cardinal_b1a
+cp_derecho_b4
+cp_erosion_rc1
+cp_follower
+cp_indulge
+cp_intermodal_rc3a
+cp_logjam_rc3pre1
+cp_mainline_rc6
+cp_resonance_rc3
+cp_science_b2
+cp_waste
+cp_wildmire_b3
 ```
+
+## Domination
+```
+cp_rooftop_b6
+dom_canalzone
+```
+
 ## Control Points + King of the Hill
 ```
 cp_sulfur_rc2
@@ -211,7 +235,10 @@ cp_overgrown
 cp_rumble_rc5
 cp_treehouse_b4
 cp_upland_rc4
-cp_hybrid_v2
+--cp_hybrid_v2--
+cp_edifice_b4
+cp_extraction_rc2
+cp_furnace_rc
 ```
 
 ## King of the Hill
@@ -238,6 +265,18 @@ koth_traingrid_b2
 koth_trainsawlaser_rc2
 koth_trenchfoot_b1a
 koth_watermill_final
+koth_airfield_b7
+koth_artefact_v1
+koth_ashville_rc1
+koth_coalplant_b7
+koth_forge_b3
+koth_fuel_a4
+koth_maple_ridge_b6
+koth_persia_b4
+koth_ramjam_rc1
+koth_reservoir_b5
+koth_sandstone_rc5
+koth_stallone_b2
 ```
 
 ## Payload
@@ -273,6 +312,7 @@ plr_cornfield_c1
 plr_highwind_a4
 plr_panic_b2
 plr_rollout_a3
+plr_hysteria_b2
 ```
 
 ## Special Delivery
@@ -300,3 +340,28 @@ pd_degroot
 pd_elvvis2
 pd_tribute_b3
 ```
+# Revamped/Pro Map Rotation
+## Control Points
+cp_warmfrost_rc1
+cp_prolands_rc1
+cp_warmfront
+cp_prolane
+cp_granary_pro_rc8
+cp_gullywash_pro
+
+## Attack & Defend
+cp_pro_dustbowl
+
+## Capture the Flag
+ctf_2fort_revamp_b3
+ctf_turbine_pro_rc4
+
+## King of the Hill
+koth_sandstone_pro_rc1
+koth_product_rc8
+koth_warmtic_b6
+koth_trainsawlaser_pro_rc1
+
+## Payload
+pl_badwater_pro_v9
+pl_barnblitz_pro6
