@@ -2,7 +2,10 @@
 This page contains current map rotation we are running now.
 
 # Update History
-This page has been updated on May 6th, 2019.
+This page has been updated on May 18th, 2019.
+
+Changelog:
+ * Added cp_big_data, cp_mist_rc1d, cp_urban_underpass_v2, cp_gravelpit_rainy, ctf_badlands_2006_rc1, ctf_isotope_b2, ctf_sawmill_rainy, ctf_turbine_remake, koth_daenam_b7a, koth_dewpoint_b1c, koth_rooftop_reborn_9, koth_slaughter_b1b, pl_badwater_rainy, pl_blastpitt_b8, pl_kinder_b14, pl_skirmish_b3, plr_hightower_rainy to the Rotation.
 
 # List of Original Maps
 # Valve Maps
@@ -175,6 +178,9 @@ ctf_wiretap_b1
 ctf_chaos
 ctf_impact2
 ctf_vitalism_b2
+ctf_badlands_2006_rc1
+ctf_isotope_b2
+ctf_sawmill_rainy
 ```
 
 ## Attack & Defend CTF
@@ -213,6 +219,9 @@ cp_resonance_rc3
 cp_science_b2
 cp_waste
 cp_wildmire_b3
+cp_big_data
+cp_mist_rc1d
+cp_urban_underpass_v2
 ```
 
 ## Domination
@@ -237,10 +246,10 @@ cp_overgrown
 cp_rumble_rc5
 cp_treehouse_b4
 cp_upland_rc4
---cp_hybrid_v2--
 cp_edifice_b4
 cp_extraction_rc2
 cp_furnace_rc
+cp_gravelpit_rainy
 ```
 
 ## King of the Hill
@@ -279,6 +288,9 @@ koth_ramjam_rc1
 koth_reservoir_b5
 koth_sandstone_rc5
 koth_stallone_b2
+koth_daenam_b7a
+koth_dewpoint_b1c
+koth_slaughter_b1b
 ```
 
 ## Payload
@@ -305,6 +317,10 @@ pl_rumble_rc1
 pl_shoreleave_rc1
 pl_volcanic_a26
 pl_waste_v2
+pl_badwater_rainy
+pl_blastpitt_b8
+pl_kinder_b14
+pl_skirmish_b3
 ```
 
 ## Payload Race
@@ -315,6 +331,7 @@ plr_highwind_a4
 plr_panic_b2
 plr_rollout_a3
 plr_hysteria_b2
+plr_hightower_rainy
 ```
 
 ## Special Delivery
@@ -344,26 +361,38 @@ pd_tribute_b3
 ```
 # Revamped/Pro Map Rotation
 ## Control Points
+```
 cp_warmfrost_rc1
 cp_prolands_rc1
 cp_warmfront
 cp_prolane
 cp_granary_pro_rc8
 cp_gullywash_pro
+```
 
 ## Attack & Defend
+```
 cp_pro_dustbowl
+```
 
 ## Capture the Flag
+```
 ctf_2fort_revamp_b3
 ctf_turbine_pro_rc4
+ctf_turbine_remake
+```
 
 ## King of the Hill
+```
 koth_sandstone_pro_rc1
 koth_product_rc8
 koth_warmtic_b6
 koth_trainsawlaser_pro_rc1
+koth_rooftop_reborn_9
+```
 
 ## Payload
+```
 pl_badwater_pro_v9
 pl_barnblitz_pro6
+```
